@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.jou
+*.log
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+build/
+__pycache__/
